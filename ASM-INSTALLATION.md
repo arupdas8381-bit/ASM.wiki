@@ -35,4 +35,34 @@
 * mkdir -p /u01/app/oracle
 * mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
 * chwon -R oracle:oinstall /u01
+***
+
 <img width="1907" height="187" alt="image" src="https://github.com/user-attachments/assets/428e5a73-572c-4a75-b104-b95a02828ce5" />
+***
+
+# Create the Directories for Oracle Grid installation
+* mkdir –p /u01/app/grid
+* mkdir –p /u01/app/grid/product/19.0.0/grid_home
+* chown -R grid:oinstall /u01/app/grid
+* chmod-R 775 /u01
+<img width="1906" height="237" alt="image" src="https://github.com/user-attachments/assets/1e1749d6-0a44-48d9-a0fb-cc487ab576b4" />
+***
+
+# Step 2 .Unzip grid file
+* df -h 
+* cd /media/sf_C_DRIVE
+* ll
+* unzip LINUX.X64_193000_grid_home.zip -d /u01/app/grid/product/19.0.0/grid_home
+<img width="1906" height="712" alt="image" src="https://github.com/user-attachments/assets/ac45bce7-2ab5-4ddd-81d8-7ccaad0f88e6" />
+<img width="1901" height="579" alt="image" src="https://github.com/user-attachments/assets/2108ff4b-5326-46f6-b901-5f4b2ee4180d" />
+
+***
+
+# Step2 .Configure Oracle ASM
+* Let us configure Oracle ASM
+* oracleasm configure -i
+* Default user to own the driver interface []: grid
+* Default group to own the driver interface []: dba
+* Start Oracle ASM library driver on boot (y/n) [n]: y
+* Scan for Oracle ASM disks on boot (y/n): y
+* Writing Oracle ASM library driver configuration: done
