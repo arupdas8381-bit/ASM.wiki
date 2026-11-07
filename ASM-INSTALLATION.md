@@ -42,8 +42,8 @@
 ***
 
 # Create the Directories for Oracle Grid installation
-* mkdir –p /u01/app/grid
-* mkdir –p /u01/app/grid/product/19.0.0/grid_home
+* mkdir -p /u01/app/grid
+* mkdir -p /u01/app/grid/product/19.0.0/grid_home
 * chown -R grid:oinstall /u01/app/grid
 * chmod-R 775 /u01
 <img width="1906" height="237" alt="image" src="https://github.com/user-attachments/assets/1e1749d6-0a44-48d9-a0fb-cc487ab576b4" />
