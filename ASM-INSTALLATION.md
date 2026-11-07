@@ -1,6 +1,6 @@
 # PART 1 .Prerequisites (Step by Step)
 ### Connect to OEL 7.9 server and install the below packages
-#### First logging to 'root' user
+#### First logging to 'root' user and run
 * yum install -y oracle-database-preinstall-19c
 * yum -y install oracleasm
 * yum -y install kmod-oracleasm
