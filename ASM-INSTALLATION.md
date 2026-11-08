@@ -60,7 +60,6 @@
 ***
 
 # Step2 .Configure Oracle ASM
-* Let us configure Oracle ASM
 * oracleasm configure -i
 * Default user to own the driver interface []: grid
 * Default group to own the driver interface []: dba
