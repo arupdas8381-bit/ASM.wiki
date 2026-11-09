@@ -35,7 +35,7 @@
 # PART 2 .Create the Directories for Oracle Database installation 
 * mkdir -p /u01/app/oracle
 * mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
-* chwon -R oracle:oinstall /u01
+* chown -R oracle:oinstall /u01
 ***
 
 <img width="1907" height="187" alt="image" src="https://github.com/user-attachments/assets/428e5a73-572c-4a75-b104-b95a02828ce5" />
