@@ -59,10 +59,55 @@
 
 ***
 
-# Step2 .Configure Oracle ASM & restart
+# Step 3 .Configure Oracle ASM & restart
 * oracleasm configure -i
 * Default user to own the driver interface []: grid
 * Default group to own the driver interface []: dba
 * Start Oracle ASM library driver on boot (y/n) [n]: y
 * Scan for Oracle ASM disks on boot (y/n): y
 * Writing Oracle ASM library driver configuration: done
+<img width="1090" height="306" alt="image" src="https://github.com/user-attachments/assets/4a178922-941b-4d11-8919-7298cd4f0977" />
+***
+
+# Step 4 .Add 25 GB HDD to virtual machine which we will use to create 3 partitions of 5,10,10 GB each for our ASM disks.
+* Open Virtual machine >> Settings >> Storage >> Controller: SATA >> Create new disk
+<img width="1526" height="769" alt="image" src="https://github.com/user-attachments/assets/68021774-d8cb-4bf3-a673-bd9370d9a53c" />
+<img width="777" height="648" alt="image" src="https://github.com/user-attachments/assets/eab3c212-154c-413e-8eea-bb13df5c74bb" />
+<img width="790" height="660" alt="image" src="https://github.com/user-attachments/assets/0971daea-2920-4e28-a012-1e01387b56ea" />
+***
+
+# Step 5 .Format the newly added disk.
+* fdisk -l
+* fdisk /dev/sdb
+<img width="730" height="609" alt="image" src="https://github.com/user-attachments/assets/6786726b-d081-4588-8dbc-bec1e830c2fd" />
+<img width="826" height="198" alt="image" src="https://github.com/user-attachments/assets/7dca66eb-223b-4db5-8702-cf6e9cc72b68" />
+***
+
+#### Create new Partition
+* n
+* ENTER
+* ENTER
+* ENTER
+* +10G
+* n
+* ENTER
+* ENTER
+* ENTER
+* ENTER
+#### Save the partition table & see
+* w
+* fdisk -l /dev/sdb
+<img width="958" height="566" alt="image" src="https://github.com/user-attachments/assets/1093af1d-2c5a-470c-8efd-07b8a48e75ca" />
+<img width="800" height="230" alt="image" src="https://github.com/user-attachments/assets/1d4bc699-3fe1-4688-bab6-16499a8245b3" />
+***
+
+# Step 6 .Create separate ASM Disk for each partition & Check
+* oracleasm createdisk DATA /dev/sdb1
+* oracleasm createdisk FRA /dev/sdb2
+* oracleasm scandisks
+* oracleasm listdisks
+<img width="616" height="277" alt="image" src="https://github.com/user-attachments/assets/18baec92-5bc0-4804-b0a1-9e49a9b8e093" />
+
+
+
+
