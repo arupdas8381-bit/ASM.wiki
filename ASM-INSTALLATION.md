@@ -107,7 +107,37 @@
 * oracleasm scandisks
 * oracleasm listdisks
 <img width="616" height="277" alt="image" src="https://github.com/user-attachments/assets/18baec92-5bc0-4804-b0a1-9e49a9b8e093" />
+***
 
+# Step 7 (A) .Install Grid Software
+* cd /u01/app/grid/product/19.0.0/grid_home/
+* ll
+* ./gridSetup.sh
+<img width="1526" height="682" alt="image" src="https://github.com/user-attachments/assets/cb673f79-923a-428d-9278-979cf223a852" />
+<img width="1526" height="192" alt="image" src="https://github.com/user-attachments/assets/3d8013af-2376-4f47-a856-c8a68a81d6d5" />
+***
 
+# Step 7 (B) .follow step by step
+<img width="669" height="500" alt="image" src="https://github.com/user-attachments/assets/6b6eeac5-d54e-4828-9251-e5b9419c3e04" />
+<img width="652" height="493" alt="image" src="https://github.com/user-attachments/assets/7aa81b3a-829a-4e31-9cef-35ee919d2956" />
+<img width="666" height="496" alt="image" src="https://github.com/user-attachments/assets/8e0ff11e-b037-4e3e-bf11-fb720e30cf0c" />
+<img width="662" height="506" alt="image" src="https://github.com/user-attachments/assets/f955941d-9b6d-4453-9e08-896879562595" />
+<img width="477" height="258" alt="image" src="https://github.com/user-attachments/assets/6de4b190-ce1f-4a0a-8896-80078355c0b6" />
+<img width="652" height="497" alt="image" src="https://github.com/user-attachments/assets/df9c68ef-c54e-4cba-ba4c-dd81b5424f9a" />
+<img width="653" height="500" alt="image" src="https://github.com/user-attachments/assets/4ef13b10-d309-4780-bcde-5debea03093e" />
+<img width="656" height="498" alt="image" src="https://github.com/user-attachments/assets/38ea4a7d-353b-45a2-8196-126e3b301cd1" />
+<img width="654" height="490" alt="image" src="https://github.com/user-attachments/assets/a7a15bd9-0ff9-4f4d-baad-bd785141f572" />
+<img width="657" height="490" alt="image" src="https://github.com/user-attachments/assets/0fd3f3db-6a6c-4f6b-9e02-50a990723e60" />
+<img width="585" height="262" alt="image" src="https://github.com/user-attachments/assets/cd769727-2190-404b-8e49-afb7bc702012" />
+<img width="653" height="496" alt="image" src="https://github.com/user-attachments/assets/f99b8a85-3a98-4830-ad26-ee4cff4953bb" />
+<img width="648" height="486" alt="image" src="https://github.com/user-attachments/assets/bdb109ad-4ba1-4a36-9e00-4f2babf7b4d7" />
+<img width="1044" height="168" alt="image" src="https://github.com/user-attachments/assets/4266e8e1-4975-40b2-8a97-2f7d904e7527" />
+<img width="658" height="497" alt="image" src="https://github.com/user-attachments/assets/5a1a5628-be30-4337-8c22-f56902a6b715" />
+<img width="657" height="484" alt="image" src="https://github.com/user-attachments/assets/3800fee3-feba-423b-8abc-6e15edfe48b8" />
+<img width="650" height="490" alt="image" src="https://github.com/user-attachments/assets/1895f43f-46d7-48ca-92ed-570f87f3b966" />
+<img width="758" height="494" alt="image" src="https://github.com/user-attachments/assets/61dc6aaa-482b-43e8-9d3b-ab75119f3eb3" />
+<img width="700" height="142" alt="image" src="https://github.com/user-attachments/assets/9ed41269-24e0-4b11-9702-02f69997be2b" />
+<img width="1390" height="617" alt="image" src="https://github.com/user-attachments/assets/263a7af3-cacc-46ca-b11d-d9e3b20de778" />
+<img width="662" height="494" alt="image" src="https://github.com/user-attachments/assets/078df227-4d06-464f-a7e8-f319cfa82fef" />
 
 
